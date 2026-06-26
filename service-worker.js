@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ultra-order-en-cache-v7';
+const CACHE_NAME = 'ultra-order-en-cache-v8';
 
 const FILES_TO_CACHE = [
   './',
