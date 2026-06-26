@@ -1040,8 +1040,8 @@ if ('serviceWorker' in navigator) {
         <h3>Enter Quantity</h3>
         <input type="number" id="qtyValue" min="1" placeholder="Enter quantity">
         <div class="qty-actions">
-            <button onclick="confirmQty()">Confirm</button>
             <button class="cancel-button" onclick="cancelQty()">Cancel</button>
+            <button onclick="confirmQty()">Confirm</button>
         </div>
     </div>
 
@@ -1049,8 +1049,8 @@ if ('serviceWorker' in navigator) {
         <div class="manual-entry-warning warning-icon" id="manualConfirmWarning"></div>
         <p class="manual-entry-prompt">This barcode is not registered.<br>Would you like to enter ITEM and QTY manually?</p>
         <div class="qty-actions">
-            <button onclick="acceptManualEntryPrompt()">Yes</button>
             <button class="cancel-button" onclick="declineManualEntryPrompt()">No</button>
+            <button onclick="acceptManualEntryPrompt()">Yes</button>
         </div>
     </div>
 
@@ -1060,8 +1060,8 @@ if ('serviceWorker' in navigator) {
         <input type="text" id="manualItemNo" class="manual-item-input" placeholder="ITEM">
         <input type="number" id="manualQtyValue" min="1" placeholder="Quantity (QTY)">
         <div class="qty-actions">
-            <button onclick="confirmManualEntry()">Confirm</button>
             <button class="cancel-button" onclick="cancelManualEntry()">Cancel</button>
+            <button onclick="confirmManualEntry()">Confirm</button>
         </div>
     </div>
 
